@@ -1,0 +1,8 @@
+# Site settings for GitHub Pages (Jekyll)
+title: "Enrique Fernández-Macías"
+url: "https://enriquefernandezmacias.github.io"
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - HOW-TO-UPDATE.md

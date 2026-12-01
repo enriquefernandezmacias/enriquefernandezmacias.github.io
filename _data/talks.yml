@@ -1,0 +1,51 @@
+# Talks and podcasts on the "Talks & writing" page, newest first.
+# kind: Talk or Podcast. date can be left empty ("").
+
+- kind: Talk
+  date: "Oct 2026"
+  title: "Charla inaugural del MADS: inteligencia artificial, empleo y desigualdad"
+  url: "https://canal.uned.es/video/6adb06be0c7763f94a0fbbc2"
+  description: "Inaugural lecture of UNED's master's programme in the analysis of social inequalities, on artificial intelligence, employment and inequality."
+  where: "UNED · Spanish · video"
+
+- kind: Talk
+  date: "2026"
+  title: "El trabajo en tiempos de algoritmos"
+  url: "https://www.youtube.com/watch?v=GUJEpzTp_Pc&t=3569s"
+  description: "On how fast AI is spreading in workplaces and what it means for work. The link starts at my talk."
+  where: "Ministerio de Trabajo y Economía Social · Spanish · video"
+
+- kind: Podcast
+  date: "Oct 2022"
+  title: "Algorithmic management: what it is, what it does and what it means for the future of work"
+  url: "https://www.ilo.org/resource/other/algorithmic-management-what-it-what-it-does-and-what-it-means-future-work"
+  description: "With Uma Rani, on how algorithmic management is spreading beyond platforms into regular workplaces."
+  where: "ILO, Global Challenges – Global Solutions, episode 22"
+
+- kind: Podcast
+  date: ""
+  title: "AI and the future of work: a threat or a promise?"
+  url: "https://www.ilo.org/resource/other/artificial-intelligence-and-future-work-threat-or-promise"
+  description: "With Uma Rani, on whether concerns about AI at work are warranted and which policies could help."
+  where: "ILO, Global Challenges – Global Solutions"
+
+- kind: Talk
+  date: "2021"
+  title: "La digitalización en el trabajo en tiempos de COVID-19"
+  url: "https://youtu.be/MrOOa7ame9M"
+  description: "How the pandemic accelerated the digitisation of work."
+  where: "FPeuskadi 2021 · Spanish · video"
+
+- kind: Talk
+  date: "Jan 2020"
+  title: "Robots in Europe: not so disruptive yet"
+  url: "https://youtu.be/dxCrL3Fpt9Y"
+  description: "Evidence on how robots are actually used in Europe and what they mean for jobs."
+  where: "Applied Machine Learning Days, EPFL, Lausanne · video"
+
+- kind: Talk
+  date: "2017"
+  title: "Work and employment in the digital age"
+  url: "https://youtu.be/J5wxyTPAuC8"
+  description: "An early version of the automation, digitisation and platforms framework."
+  where: "re:connecting Europe 2017 · video"
