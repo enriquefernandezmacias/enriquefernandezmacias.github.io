@@ -39,6 +39,10 @@ The publication then appears on the Publications page, in the theme filter and i
 
 Copy an entry at the top of `_data/news.yml`, `_data/talks.yml` or `_data/columns.yml` and edit it. Each file starts with a short note on the fields.
 
+## Google Analytics and Search Console
+
+The Google Analytics tag in `_layouts/default.html` (the `gtag.js` lines in the `<head>`) also proves to Google Search Console that the site is yours. Don't remove it, or Search Console loses access.
+
 ## If something goes wrong
 
 - Indentation matters in the `.yml` files: keep the same spacing as the entries around it.
