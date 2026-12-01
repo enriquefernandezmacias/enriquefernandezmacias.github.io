@@ -1,0 +1,11 @@
+# Publication types (the key is used in publications.yml)
+- key: book
+  name: "Book"
+- key: journal
+  name: "Journal article"
+- key: chapter
+  name: "Book chapter"
+- key: report
+  name: "Report or working paper"
+- key: other
+  name: "Other article"

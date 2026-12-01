@@ -1,171 +1,62 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Enrique Fernández-Macías — Research on Work, Technology and Employment</title>
-  <meta name="description" content="Research on how digital technologies are reshaping work in Europe: automation, digitisation, platformisation, job quality and inequality.">
-  <link rel="stylesheet" href="style.css">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TLWXJH9JFY"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+---
+layout: default
+title: "Enrique Fernández-Macías: work, technology and employment"
+description: "Research on how digital technologies are reshaping work in Europe: automation, AI, digitisation, platformisation, job quality and inequality."
+nav: home
+---
+<section class="wrap hero-personal">
+<img class="portrait" src="photo.jpg" alt="Enrique Fernández-Macías" width="300" height="375">
+<div>
+<h1>Enrique Fernández-Macías</h1>
+<p class="role">Researcher at the European Commission's Joint Research Centre in Seville</p>
+<p class="lede">I study how work is changing, and what that means for people. My research sits between economics and sociology: how technology, institutions and economic structures shape what people do at work, how their work is organised, and the quality of their jobs.</p>
+<p class="claim">After nearly a decade looking at robots, digital tools, algorithms and AI, my main conclusion is that digital technology has changed how work is organised and controlled far more than how many jobs there are.</p>
+<p class="links-row"><a class="btn" href="#book">Read my new book</a><a class="more" href="research.html">Research</a><a class="more" href="publications.html">Publications</a><a class="more" href="mailto:Enrique.FERNANDEZ-MACIAS@ec.europa.eu">Email me</a></p>
+</div>
+</section>
 
-  gtag('config', 'G-TLWXJH9JFY');
-</script>
-</head>
-<body>
+<section class="band panel-band" id="book">
+<div class="wrap book-grid">
+<div class="book-cover"><img src="cover.jpg" alt="Cover of Beyond Automation" width="240" height="340" onerror="this.parentElement.classList.add('nocover');this.remove()">
+<div class="book" aria-hidden="true">
+<div class="marks"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="bt">Beyond Automation</div>
+<div class="bs">The Transformation of Work from the Computer to Generative AI</div>
+<div class="ba">Fernández-Macías, González-Vázquez, Torrejón Pérez, Nurski</div>
+<div class="bb">Open access</div>
+</div>
+</div>
+<div class="book-text">
+<p class="kicker">New book, November 2026</p>
+<h2>Beyond Automation: The Transformation of Work from the Computer to Generative AI</h2>
+<p class="muted">With Ignacio González-Vázquez, Sergio Torrejón Pérez and Laura Nurski. Palgrave Macmillan, free to read online.</p>
+<p class="lede">Drawing on about a decade of European research, the book argues that automation mostly replaces specific tasks rather than whole jobs, with modest and largely positive effects on employment. The bigger changes lie elsewhere: in the standardisation of work, and in the spread of digital monitoring and algorithmic management, which are reducing workers' autonomy. Generative AI is likely to push both further.</p>
+<p class="links-row"><a class="btn" href="https://doi.org/10.1007/978-3-032-35985-8">Read it free at Springer</a><a class="more" href="https://publications.jrc.ec.europa.eu/repository/handle/JRC147019">The framework in a working paper</a></p>
+</div>
+</div>
+</section>
 
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">E. Fernández-Macías</a>
-      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
-      </button>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="data-tools.html">Data &amp; Tools</a></li>
-        <li><a href="media.html">Media &amp; Policy</a></li>
-      </ul>
-    </div>
-  </nav>
+<section class="band">
+<div class="wrap">
+<h2>Three ways digital technology changes work</h2>
+<p class="lede muted" style="margin-top:12px">The <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC147019">framework</a> behind most of my recent research separates three channels, which have very different effects.</p>
+<div class="vectors">
+<div class="vector"><h3>Automation</h3><p class="find">Small and mostly positive effects on employment.</p><p>Machines replacing human tasks. Industrial robots have not destroyed jobs in Europe, and sectors that adopted more of them often did better. AI exposure is rising fast, but exposure is not replacement.</p><p><a class="more" href="research.html#automation">Automation and AI</a></p></div>
+<div class="vector"><h3>Digitisation</h3><p class="find">The most tangible change so far.</p><p>Digital tools changing what people actually do at work: task content, skills and work organisation. On balance, it has gone together with more intense work and less autonomy for workers.</p><p><a class="more" href="research.html#digitisation">Digitisation and telework</a></p></div>
+<div class="vector"><h3>Platformisation</h3><p class="find">Potentially the most consequential.</p><p>Digital monitoring and algorithmic management, spreading from gig platforms into ordinary workplaces. It raises new questions about autonomy and control at work, and AI is likely to accelerate it.</p><p><a class="more" href="research.html#platformisation">Platformisation</a></p></div>
+</div>
+</div>
+</section>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <div class="hero-grid">
-        <div class="hero-text fade-in">
-          <h1>Enrique Fernández-Macías</h1>
-          <p class="lead"></p>
-          <p style="font-size:0.92rem; color:var(--text-light);">
-            I'm a researcher at the <a href="https://joint-research-centre.ec.europa.eu/" target="_blank">Joint Research Centre</a> of the European Commission in Seville. My work sits between economics and sociology, trying to understand how technology, institutions and economic structures shape the world of work, and what European policy can do about it.
-          </p>
-          <p style="font-size:0.92rem; color:var(--text-light);">
-            Over the last few years, my research has focused on three ways digital technologies affect work: through <strong>automation</strong> (replacing human tasks with machines), <strong>digitisation</strong> (changing how work is done), and <strong>platformisation</strong> (new forms of algorithmic management and control). More on this below and on the <a href="research.html">research page</a>.
-          </p>
-          <div class="hero-links">
-            <a href="mailto:Enrique.FERNANDEZ-MACIAS@ec.europa.eu">Email</a>
-            <a href="https://scholar.google.com/citations?hl=en&user=EjNnU9gAAAAJ" target="_blank">Google Scholar</a>
-            <a href="https://www.researchgate.net/profile/Enrique_Macias" target="_blank">ResearchGate</a>
-            <a href="https://bsky.app/profile/quiquefm.bsky.social" target="_blank">Bluesky</a>
-          </div>
-        </div>
-        <div class="hero-photo fade-in fade-in-d1">
-          <!-- Photo from WordPress site — save your photo as photo.jpg and upload it -->
-          <img src="photo.jpg" alt="Enrique Fernández-Macías">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Three vectors -->
-  <section class="banner">
-    <div class="container">
-      <h2>Three vectors of digital change at work</h2>
-      <p style="max-width:640px; font-size:0.9rem;">A framework for understanding how digital technologies are transforming the world of work, developed over nearly a decade of research by our team at the JRC and set out in our new book <a href="https://doi.org/10.1007/978-3-032-35985-8" target="_blank" style="color:var(--rust-light);">Beyond Automation</a> (2026, open access). The main impact so far has been on how work is coordinated and controlled, rather than on how many jobs there are.</p>
-      <div class="banner-cols">
-        <div class="banner-col">
-          <h3>Automation</h3>
-          <p>The replacement of human tasks by machines. Despite the fears, its employment effects have been small and generally positive: industrial robots have not destroyed jobs in Europe, and sectors that adopted more of them often did better economically.</p>
-        </div>
-        <div class="banner-col">
-          <h3>Digitisation</h3>
-          <p>How digital tools change what people actually do at work: task content, skill demands, work organisation. This has been the most tangible channel of change so far, and it has gone together with a significant intensification of work and an erosion of worker autonomy.</p>
-        </div>
-        <div class="banner-col">
-          <h3>Platformisation</h3>
-          <p>Digital monitoring and algorithmic management, spreading from digital labour platforms into regular workplaces, as our <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC143072" target="_blank" style="color:var(--rust-light);">AIM-WORK survey</a> shows. Potentially the most consequential of the three, and the rapid integration of AI is likely to accelerate it.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Research questions -->
-  <section class="section">
-    <div class="container">
-      <span class="label">Research Questions</span>
-      <h2>What I've been working on</h2>
-      <p style="font-size:0.92rem; color:var(--text-light); margin-bottom:1.5rem; max-width:640px;">Some of the questions that have been driving my research over the past few years, with links to the relevant work.</p>
-
-      <div class="card-grid">
-        <div class="card">
-          <span class="tag">Automation &amp; AI</span>
-          <h3><a href="research.html#automation">Can machines replace human workers?</a></h3>
-          <p>Robots haven't destroyed jobs in Europe. Generative AI has sharply increased exposure across all occupations, but machines can take over the operational side of work, not the agency behind it. What happens next depends on how work is organised, and on who controls AI.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Platformisation</span>
-          <h3><a href="research.html#platformisation">What happens when algorithms manage workers?</a></h3>
-          <p>We surveyed 70,000+ workers across all EU countries. Some forms of platformisation go together with less autonomy and more intense work, especially in manual jobs, but almost only in Central-Eastern Europe. Institutions seem to make the difference.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Telework</span>
-          <h3><a href="research.html#digitisation">Who can work from home and who can't?</a></h3>
-          <p>During the pandemic, telework exposed a new fault line in labour markets. Only about 37% of EU jobs can be done remotely, and the divide maps onto existing inequalities.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Employment Structure</span>
-          <h3><a href="research.html#structural-change">Is Europe polarising or upgrading?</a></h3>
-          <p>Upgrading dominated Europe's long expansion before 2008. Since then the picture is more mixed: private services have grown in a polarised way, while public services have kept pushing towards better jobs.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Inequality</span>
-          <h3><a href="research.html#inequality">What happened to EU convergence?</a></h3>
-          <p>Before 2008, wages and incomes were converging across EU countries, reducing overall inequality. The crisis broke that trend. Where do we stand now?</p>
-        </div>
-        <div class="card">
-          <span class="tag">Job Quality</span>
-          <h3><a href="research.html#job-quality">Can we measure what makes a good job?</a></h3>
-          <p>Job quality matters beyond wages: security, autonomy, skills, social environment, physical conditions. We've been developing tools to measure and compare it across Europe.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Figure -->
-  <section class="section" style="padding-top:0;">
-    <div class="container">
-      <div class="figure-box">
-        <img src="https://www.socialeurope.eu/wp-content/uploads/2025/10/Fernandez-Macias-et-al-table-1024x543.png" alt="The platformisation of work in the EU — types and prevalence" onerror="this.parentElement.style.display='none'">
-        <div class="caption">The platformisation of work in the EU: types and prevalence. From González-Vázquez et al. (2025), "Digital Monitoring, Algorithmic Management and the Platformisation of Work in Europe."</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Recent work -->
-  <section class="section" style="background:var(--bg-warm); border-top:1px solid var(--border-light); border-bottom:1px solid var(--border-light);">
-    <div class="container">
-      <span class="label">Recent Work</span>
-      <h2>Latest publications</h2>
-      <div style="margin-top:1rem;">
-        <div class="pub-item"><span class="pub-year">2026</span> With González-Vázquez, I., Torrejón Pérez, S. and Nurski, L. <a href="https://doi.org/10.1007/978-3-032-35985-8" target="_blank">Beyond Automation: The Transformation of Work from the Computer to Generative AI</a>. Palgrave Macmillan. Open access.</div>
-        <div class="pub-item"><span class="pub-year">2026</span> With Casas, P., Martínez-Plumed, F., Gómez, E., González-Vázquez, I. and Salotti, S. <a href="https://doi.org/10.1016/j.strueco.2026.07.016" target="_blank">Revisiting the occupational impact of AI in the generative AI era</a>. <em>Structural Change and Economic Dynamics</em>.</div>
-        <div class="pub-item"><span class="pub-year">2026</span> <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC147594" target="_blank">Can machines replace human workers? Notes on agency, automation, and AI</a>. JRC Working Paper 2026/06.</div>
-        <div class="pub-item"><span class="pub-year">2026</span> <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC147019" target="_blank">Data, algorithms and platforms: A framework for understanding work and employment in the late digital age</a>. JRC Working Paper 2026/04.</div>
-        <div class="pub-item"><span class="pub-year">2026</span> With Mariscal de Gante, Á. and González-Vázquez, I. <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC145550" target="_blank">Job quality and the platformisation of regular work: A cross-country analysis of digital monitoring and algorithmic management in the EU</a>. JRC Working Paper 2026/01.</div>
-        <div class="pub-item"><span class="pub-year">2026</span> With Villani, D., González-Vázquez, I. and Oshafi, V. <a href="https://www.sciencedirect.com/science/article/pii/S0921800925003167" target="_blank">The grey shades of green jobs: Unpacking the occupational approach to green employment</a>. <em>Ecological Economics</em>, 240.</div>
-        <div class="pub-item"><span class="pub-year">2025</span> With González-Vázquez, I., Wright, S., and Villani, D. <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC143072" target="_blank">Digital Monitoring, Algorithmic Management and the Platformisation of Work in Europe</a>. JRC Report.</div>
-      </div>
-      <p style="margin-top:1.2rem;"><a href="publications.html" style="font-weight:600;">All publications →</a></p>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div>Enrique Fernández-Macías · Joint Research Centre, European Commission, Seville</div>
-        <ul class="footer-links">
-          <li><a href="https://scholar.google.com/citations?hl=en&user=EjNnU9gAAAAJ" target="_blank">Scholar</a></li>
-          <li><a href="https://www.researchgate.net/profile/Enrique_Macias" target="_blank">ResearchGate</a></li>
-          <li><a href="https://bsky.app/profile/quiquefm.bsky.social" target="_blank">Bluesky</a></li>
-        </ul>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+<section class="band">
+<div class="wrap two">
+<div>
+<h2>What's new</h2>
+<ul class="dated">{%- for n in site.data.news %}<li><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>{%- endfor %}</ul>
+</div>
+<div>
+<h2>Research themes</h2>
+<ul class="qlist"><li><a href="research.html#automation"><span class="t">Automation and AI</span><span class="q">Can machines replace human workers?</span></a></li><li><a href="research.html#digitisation"><span class="t">Digitisation and telework</span><span class="q">How do digital tools change what people do at work?</span></a></li><li><a href="research.html#platformisation"><span class="t">Platformisation and algorithmic management</span><span class="q">What happens when algorithms manage workers?</span></a></li><li><a href="research.html#structure"><span class="t">Employment structure</span><span class="q">Is Europe polarising or upgrading?</span></a></li><li><a href="research.html#quality"><span class="t">Job quality</span><span class="q">Can we measure what makes a good job?</span></a></li><li><a href="research.html#inequality"><span class="t">Wage and income inequality</span><span class="q">What happened to EU convergence?</span></a></li></ul>
+</div>
+</div>
+</section>

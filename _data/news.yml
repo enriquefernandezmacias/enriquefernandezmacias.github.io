@@ -1,0 +1,26 @@
+# "What's new" on the homepage, newest first. Every entry is shown, so remove old ones now and then.
+# text: *italics* with asterisks, links as [text](https://link).
+
+- date: "Nov 2026"
+  text: "New open-access book with Ignacio González-Vázquez, Sergio Torrejón Pérez and Laura Nurski: [Beyond Automation](https://doi.org/10.1007/978-3-032-35985-8)."
+
+- date: "Oct 2026"
+  text: "Inaugural lecture for UNED's master's in social inequalities, on AI, employment and inequality. [Video](media.html#talks) (in Spanish)."
+
+- date: "Sep 2026"
+  text: "Column for Social Europe: [The Hugging Face incident and the future of work](https://www.socialeurope.eu/the-hugging-face-incident-and-the-future-of-work)."
+
+- date: "Aug 2026"
+  text: "Published in *Structural Change and Economic Dynamics*: [A rising tide: revisiting the occupational impact of AI in the generative era](https://doi.org/10.1016/j.strueco.2026.07.016)."
+
+- date: "Aug 2026"
+  text: "Working paper: [Can machines replace human workers? Notes on agency, automation, and AI](https://publications.jrc.ec.europa.eu/repository/handle/JRC147594)."
+
+- date: "Jul 2026"
+  text: "Working paper: [The distribution of tasks in Europe: new evidence from the Labour Force Survey](https://publications.jrc.ec.europa.eu/repository/handle/JRC147883)."
+
+- date: "Jun 2026"
+  text: "Published in *Regional Studies*: [The geography of artificial intelligence in European regions](https://doi.org/10.1080/00343404.2026.2681659)."
+
+- date: "May 2026"
+  text: "Working paper: [Data, algorithms and platforms](https://publications.jrc.ec.europa.eu/repository/handle/JRC147019), a framework for work in the late digital age."

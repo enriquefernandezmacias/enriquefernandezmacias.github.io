@@ -1,0 +1,13 @@
+# Research themes (the key is used in publications.yml)
+- key: automation
+  name: "Automation and AI"
+- key: digitisation
+  name: "Digitisation and telework"
+- key: platformisation
+  name: "Platformisation and algorithmic management"
+- key: structure
+  name: "Employment structure"
+- key: quality
+  name: "Job quality"
+- key: inequality
+  name: "Wage and income inequality"
